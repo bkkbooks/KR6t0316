@@ -1,0 +1,106 @@
+canonical_identifier: bkk:krp/KR6t0316/T/v1
+canonical_location: https://kanripo.org/bkk/KR6t0316/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0316_001-T.yaml, hash: 'sha256:7566b1a5795c8be57cd41409a3cbc06aad324fd0fb226cfe30d40ed408f5598a'}
+  - {seq: 2, filename: KR6t0316_002-T.yaml, hash: 'sha256:2046153df0a176670d4faa7e40cb4afe1ffd0b71d7f9771158fa278683c83800'}
+  - {seq: 3, filename: KR6t0316_003-T.yaml, hash: 'sha256:a92e8404ff53395fe300417c57d21ebb350db3b36bc95f8cdef26767ac1118a5'}
+  - {seq: 4, filename: KR6t0316_004-T.yaml, hash: 'sha256:9e3e75e48e4272c5b5f3c230d835e9a9b76ce547e61776cedb62e02bcc74f0fa'}
+  - {seq: 5, filename: KR6t0316_005-T.yaml, hash: 'sha256:4198a3808ad978efba3b50b46dc74b47e2e451b4f17d81ff4168e255fbc30645'}
+  - {seq: 6, filename: KR6t0316_006-T.yaml, hash: 'sha256:f3c9efd4d924a177f6dcdf6c312279c85a6ce9d3639a1a2ad8c333f7b3e31e3a'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0316_001-T.markers.yaml, hash: 'sha256:2533c5d0c09186c01a49e941c7af2497c01d992a79541fcabfff0633ae3b8a70'}
+  - {seq: 2, role: markers, filename: assets/KR6t0316_002-T.markers.yaml, hash: 'sha256:8d6273d8b16c747440598d508ca1845596f9a65d075aef4d8883ecc8a2dd04b8'}
+  - {seq: 3, role: markers, filename: assets/KR6t0316_003-T.markers.yaml, hash: 'sha256:599af807ebdd5caaa3bb0547909544fa395f6848e09211b9e7835ebcf6ff4b95'}
+  - {seq: 4, role: markers, filename: assets/KR6t0316_004-T.markers.yaml, hash: 'sha256:26eba6772c728e4059a6ef5d63d901991f207e61a9557b14ef0d0c56d63807e7'}
+  - {seq: 5, role: markers, filename: assets/KR6t0316_005-T.markers.yaml, hash: 'sha256:2842d4ce6a40c456455a0cacc306b525e29f6988cd1bc1bfa1213a326c98a571'}
+  - {seq: 6, role: markers, filename: assets/KR6t0316_006-T.markers.yaml, hash: 'sha256:45401b3ba85c3fb266c4b1a459b50b3931d16c178611d85868905e6d653dc191'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 1090
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 15903
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 19497
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 18548
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 22599
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 21775
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6t0316_T_006-0089a12.h.6
+    span:
+    - body
+    - 0
+    - 21775
+  label: 選擇傳弘決疑鈔卷第五
+  type: section
+  level: 2
+metadata:
+  title: 選擇傳弘決疑鈔
+  identifiers:
+    krp: KR6t0316
+    canon: T
+    vol: '83'
+    'no': '2610'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0316.xml
+  edition:
+    short: T
+hash: sha256:4d0dd80c060c6af89bddb1594e70bfe984a4723aa3768a152857963dcf02f68a
